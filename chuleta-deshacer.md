@@ -6,3 +6,4 @@
 | Hice commit pero no quiero ese ultimo commit ni los cambios | git reset --hard HEAD~1 |
 | Tengo que guardar mi trabajo ya que me olvide de hacer pull | git stash |
 | Hice un commit que tengo que deshacer pero quiero mantener los cambios | git reset --mixed HEAD~1 |
+| He perdido commit tras un reset | git reflog |
