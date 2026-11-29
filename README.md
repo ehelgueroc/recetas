@@ -1,13 +1,12 @@
 # Titulo del README
 
-## Índice de recetas
+# Indice
 
-- [Tortilla](tortilla.md)
-- [Gazpacho](gazpacho.md)
-- [Papas arrugadas](papas-arrugadas.md)
-- [Mojo](mojo.md)
-- [Flan](flan.md)
-- [Sangría](sangria.md)
+- Tortilla
+- Gazpacho
+-Sangria
+- Flan
+- Mojo
 
 Description of the folder origin
 
